@@ -11,6 +11,7 @@ public record ReviewRequest(
         @JsonProperty("reviewee_id")
         String revieweeId,
 
+        @JsonProperty("tag_id")
         Long tagId
 ) {
     public Review toEntity(String reviewerId, Tag tag) {
