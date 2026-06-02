@@ -22,7 +22,7 @@ public record ReviewSearchResponse(
 ) {
     public static ReviewSearchResponse from(Review review) {
         return new ReviewSearchResponse(
-                review.getTag().getName(),
+                review.getTag() != null ? review.getTag().getName() : null,
                 review.getCreatedAt(),
                 review.getUpdatedAt(),
                 review.getReviewerName(),
